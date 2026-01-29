@@ -1,0 +1,40 @@
+<div class="bg-black full-page d-flex align-items-center justify-content-center">
+
+  <div class="container mt-4">
+    <div class="row justify-content-center">
+    <div class="col-md-4">
+
+    <h1 class="text-center text-warning">EMI CALCULATOR</h1>
+    <p class="text-center text-light">Calculate your EMI easily and quickly!</p>
+
+    <form>
+    <div class="mt-4">
+        <label class="text-light">Loan Amount:</label>
+        <input type="number" name="loanAmount" [(ngModel)]="loanAmount" class="form-control">
+    </div>
+
+    <div class="mt-4">
+    <label class="text-light">Interest Rate (% per year):</label>
+    <input type="number" name="interestRate" [(ngModel)]="interestRate" class="form-control">
+    </div>
+
+    <div class="mt-4">
+    <label class="text-light">Tenure (in years):</label>
+    <input type="number" name="tenure" [(ngModel)]="tenure" class="form-control">
+    </div>
+
+    <div class="mt-4">
+    <button (click)="calculateEMI()" type="button" class="btn btn-warning w-100">Calculate EMI </button>
+      </div>
+
+    <div class="mt-4 text-center text-light">
+    <h3>Your Monthly EMI... = {{ emi }}</h3></div>
+        
+
+</form>
+
+      </div>
+</div>
+  </div>
+
+</div>
