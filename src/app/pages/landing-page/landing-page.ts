@@ -1,4 +1,5 @@
 import { Component } from '@angular/core';
+import { Router } from '@angular/router';
 
 @Component({
   selector: 'app-landing-page',
@@ -8,4 +9,16 @@ import { Component } from '@angular/core';
 })
 export class LandingPage {
 
+  constructor(private route:Router){}
+  isStatus:boolean = true
+
+  btnClick(){
+  this.route.navigateByUrl('/login')
 }
+  btnClickReg(){
+  this.route.navigateByUrl('/register')
+}
+
+
+}
+

@@ -7,11 +7,11 @@ import { Pnf } from './pages/pnf/pnf';
 
 export const routes: Routes = [
     {
-        path: 'landingpage', component:LandingPage
+        path: '', component:LandingPage
 
     },
     {
-        path: '', component:Login
+        path: 'login', component:Login
 
     },
     {
